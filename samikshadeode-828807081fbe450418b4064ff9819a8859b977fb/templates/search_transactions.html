@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Search transactions
+{% endblock %}
+
+{% block main %}
+
+    <div class="container">
+        <h3>Search Transactions</h3>
+        <form action="search_transaction" method="post">
+             <input class="form-control mx-auto w-auto" name="search_date" placeholder ="Date" type="date">
+              <button class="btn btn-primary" type="submit">Submit</button>
+        </form>
+    </div>
+{% endblock %}
+

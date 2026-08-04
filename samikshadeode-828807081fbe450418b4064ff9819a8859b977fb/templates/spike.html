@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+
+{% block title %}
+   Spike detection
+{% endblock %}
+
+{% block main %}
+{% if sum1>(sum2*1.5) %}
+<div class="toast show text-bg-danger" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="toast-header">
+    <img src="..." class="rounded me-2" alt="...">
+    <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+  <div class="toast-body">
+   Warning!You spent more money this week than last week !
+  </div>
+</div>
+
+
+{% else  %}
+<div class="toast show text-bg-success" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="toast-header">
+    <img src="..." class="rounded me-2" alt="...">
+    <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+  </div>
+  <div class="toast-body">
+   You spent less money this week than last week!
+  </div>
+</div>
+{% endif %}
+
+
+{% endblock %}

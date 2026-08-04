@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+
+{% block main %}
+
+<div class="container">
+  <div class="row">
+
+
+
+
+      <form action="/calculate_between_2_dates" method="post">
+  <h3>Start Date</h3>
+ <input class="form-control mx-auto w-auto mb-3" name="start_date" placeholder ="Date" type="date">
+  <h3>End Date</h3>
+  <input class="form-control mx-auto w-auto mb-3" name="end_date" placeholder="Date" type="date">
+
+
+ <button class="btn btn-primary" type="submit">Submit</button>
+
+
+
+</form>
+
+
+  </div>
+    </div>
+
+
+
+
+
+
+{% endblock %}
+
+
+

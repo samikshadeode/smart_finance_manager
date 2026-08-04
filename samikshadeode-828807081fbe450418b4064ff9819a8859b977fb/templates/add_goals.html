@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Add Goals
+{% endblock %}
+
+{% block main %}
+
+<div class="container">
+  <div class="row">
+
+      <h3>Income</h3>
+      <form action="/goals" method="post">
+
+ <input class="form-control mx-auto w-auto mb-3" name="goal" placeholder ="Goal(ex.Japan trip,Mom's bday gift etc.)" type="text">
+<input class="form-control mx-auto w-auto mb-3" name="amount" placeholder ="Amount" type="number">
+<input class="form-control mx-auto w-auto mb-3" name="date" placeholder ="Target date" type="date">
+
+ <button class="btn btn-primary" type="submit">Submit</button>
+
+</form>
+
+  </div>
+
+  </div>
+
+
+
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+{% block title %}
+    Add Budgets
+{% endblock %}
+
+{% block main %}
+
+<div class="container">
+  <div class="row">
+
+
+      <h3>Budgets</h3>
+      <form action="/set_budgets" method="post">
+        <select name="budget_categories" class="form-select mx-auto w-auto mb-3">
+   <option disabled selected>Select Category</option>
+    <option>Stationery</option>
+    <option>Tuition</option>
+    <option>Grocery</option>
+    <option>Recreation</option>
+
+ </select>
+
+ <input class="form-control mx-auto w-auto mb-3" name="budget" placeholder ="Set Budgets" type="number">
+
+ <button class="btn btn-primary" type="submit">Submit</button>
+
+</form>
+
+
+
+
+
+
+
+{% endblock %}
+
+
+

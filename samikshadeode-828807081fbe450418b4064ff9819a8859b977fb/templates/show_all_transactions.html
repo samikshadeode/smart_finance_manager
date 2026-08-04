@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+
+{% block main %}
+
+<h2>Transaction History</h2>
+<table class="table">
+    <style>
+        table,th,td{
+            border:1px solid black
+        }
+        border:1px solid black
+    </style>
+
+    <tr>
+        <th>Transaction id</th>
+        <th>Amount</th>
+        <th>Type</th>
+        <th>Category</th>
+        <th>Timestamp</th>
+
+    </tr>
+
+    {% for row in rows %}
+
+    <tr>
+        <td>{{ row.transaction_id }}</td>
+        <td>{{ row.amount }}</td>
+        <td>{{ row.type }}</td>
+        <td>{{ row.category }}</td>
+        <td>{{ row.date }}</td>
+        
+    </tr>
+    {% endfor %}
+</table>
+
+
+{% endblock %}
+

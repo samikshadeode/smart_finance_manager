@@ -1,0 +1,42 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Detect Recurring transactions
+{% endblock %}
+
+{% block main %}
+    <h2>Transactions</h2>
+   <table class="table">
+
+       <style>
+        table,th,td{
+            border:1px solid black;
+            border-collapse: collapse;
+        }
+
+    </style>
+
+    <tr>
+
+        <th>Category</th>
+        <th>Amount</th>
+        <th>Day of the month</th>
+
+        </tr>
+
+       {% for recurring in recurrings %}
+       <tr>
+
+         <td>{{ recurring.category }}</td>
+          <td>{{ recurring.amount }}</td>
+           <td>{{ recurring.day }}</td>
+
+
+
+        </tr>
+
+
+ {% endfor %}
+
+   </table>
+{% endblock %}

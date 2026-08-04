@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Add Savings
+{% endblock %}
+
+{% block main %}
+
+<div class="container">
+  <div class="row">
+
+
+
+      <h3>Savings</h3>
+      <form action="/add_savings" method="post">
+
+ <input class="form-control mx-auto w-auto mb-3" name="savings" placeholder ="savings" type="number">
+ <select name="purpose">
+    <option disabled selected value=" ">Goal</option>
+    {% for goal in goals %}
+
+    <option value="{{  goal['purpose']  }}">{{  goal['purpose']  }}</option>
+
+    {% endfor %}
+    </select>
+
+ <button class="btn btn-primary" type="submit">Submit</button>
+
+</form>
+
+  </div>
+    </div>
+
+
+
+{% endblock %}
+

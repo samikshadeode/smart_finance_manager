@@ -1,0 +1,38 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Optimal Allocation
+{% endblock %}
+
+{% block main %}
+    <h2>Optimal budget allocation</h2>
+   <table class="table">
+
+       <style>
+        table,th,td{
+            border:1px solid black;
+            border-collapse: collapse;
+        }
+
+    </style>
+
+    <tr>
+        <th>Category</th>
+        <th>Amount</th>
+
+        </tr>
+
+       {% for allocation in allocations %}
+       <tr>
+
+         <td>{{ allocation.category }}</td>
+          <td>{{ allocation.limit }}</td>
+
+
+        </tr>
+
+
+ {% endfor %}
+
+   </table>
+{% endblock %}

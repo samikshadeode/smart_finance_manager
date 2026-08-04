@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}
+   View Progress
+
+{% endblock %}
+
+{% block main %}
+{% for progress in progresses %}
+
+<div class="progress mb-3" role="progressbar" aria-label="Success example" aria-valuenow="{{ progress.progress_percentage }}" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-success " style="width:{{ progress.progress_percentage }}%">{{ progress.purpose }}</div>
+  <p>{{ progress.progress_percentage }}</p>
+</div>
+
+{% endfor %}
+
+
+{% endblock %}
